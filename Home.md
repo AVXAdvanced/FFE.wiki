@@ -1,4 +1,4 @@
-Welcome to the FFE (Friend File Encryptor) Wiki!
+**Welcome to the FFE (Friend File Encryptor) Wiki!**
 
 Before you open an issue, please check out this wiki! 
 You might find your answer here...
@@ -13,7 +13,7 @@ and how it ends up as a program on your computer!
 Sadly, the Wiki pages are not sorted properly. If you don't see the page you need, 
 please search for it, using the search bar above.
 
-Planned Wiki Pages:
+**Planned Wiki Pages:**
 
 _Key Transfer (Planned by 2/5/2025)_
 
