@@ -8,7 +8,7 @@ C:\Users\[Your Windows User Name]\AppData\Local\Programs\FFE [Version Number]
 
 ****DO NOT START THE PROGRAM YET!****
 
-##2. Navigate to your old Installation folder
+## 2. Navigate to your old Installation folder
 
 Now, navigate to the installation folder of the older install of FFE. The folder path will look something like:
 
