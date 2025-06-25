@@ -1,15 +1,30 @@
-Encrypting a file in FFE is relatively simple. You Choose "Encrypt" from the main menu, and you drag a file from your _Windows File Explorer_ into the FFE Window.
+# 🔐 Encrypting a File with FFE
 
-Additionally, you can manually type out the path where your file is located.
+Encrypting a file in FFE is super simple — no confusing steps, no terminal commands, no BS.
 
-Then you just hit ENTER, and FFE will spit out a ".enc" file in the same directory where the original file was located.
-That ".enc" file should have the same name and extension as your original file.
+## 🚀 How to Encrypt
 
-For Example:
+1. **Launch FFE** and click the **"Encrypt"** option on the home screen.
 
-Original File: Random Image.png
-Encrypted File: Random Image.png.enc
+2. A **file picker window** will pop up. Just **choose the file you want to encrypt**.
 
-These .enc files can only be opened by FFE, and of course, you need the right key file.
+3. FFE will do its thing and create a new file with the same name, but with `.enc` added to the end.  
+   It’ll be saved in the **same folder** as your original file.
 
-Head to the "Decrypt" section of this Wiki to find out how to get your file back!
+## 🧪 Example
+
+Original File:  
+
+Random Image.png
+
+Encrypted Output:
+
+Random Image.png.enc
+
+## 🔑 Important Notes
+
+- These `.enc` files **can only be opened with FFE**.
+- You (or the person decrypting the file) will need the correct `main_key.key` to unlock it.
+- Ready to get your file back? Head over to the [Decrypting a File](link-to-decrypt-page) section.
+
+That’s it — quick, secure, and no hassle.
