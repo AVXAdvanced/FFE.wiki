@@ -1,19 +1,25 @@
-Alright, so you encrypted a file, and now you or your friend wants it back.
+# 🔓 Decrypting a File with FFE
 
-So, this is also relatively simple. First of all, you need the right key file.
-If someone sent you this and you get an error, ask them for a key file and follow the 
-Key File Transfer Guide first.
+So, you encrypted a file — nice. Now you (or a friend) need to get it back to its original (aka decrypted) state. No worries — decrypting is just as simple as encrypting.
 
-Alright, so let's assume you have that key file. 
+## ✅ Before You Begin
 
-In the home menu of FFE, select the "Decrypt" option.
+First things first:  
+Make sure you **have the correct key file**.  
+If you're getting an error when trying to decrypt, you’re probably missing it.
 
-Then, as per the instructions displayed, drag the ".enc" file you want to decrypt
-into the FFE window. 
+> **Don’t have the key?**  
+> Ask whoever encrypted the file to send it to you, then check out the [Key File Transfer Guide](link-to-guide) before continuing.
 
-Additionally, you can also manually type out the path of the file you would like to decrypt.
+## 🧩 Step-by-Step Decryption
 
-Now, just press ENTER, and FFE will spit out the original file in the same directory as the
-.enc file you dropped into FFE.
+1. **Open FFE** and select the **"Decrypt"** option from the home menu.
+2. You’ll see a file explorer prompt asking for the `.enc` file you want to decrypt.
+   - Select the '.enc' file you would like to decrypt and click "Select" in the bottom right corner.
+3. Wait for FFE to work it's magic!
 
-And you're done! Great Job!
+FFE will decrypt the file and save the **decrypted version in the same folder** where the `.enc` file was.
+
+---
+
+🎉 And that’s it! You’ve successfully decrypted your file!
