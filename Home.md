@@ -1,28 +1,33 @@
-# Welcome to the FFE Wiki!
+# 👋 Welcome to the FFE Wiki!
 
-## Overview
+![ffe_wiki_banner_lr](https://drive.google.com/uc?export=view&id=13asxRbwtJVb-y-e6NpFtiEbV4-jZvLUp)
 
-The FFE Wiki is the place to find various documentation about Friend File Encryptor, from Encrypting a File to Definition Naming!
-We recommend you check the Wiki before opening a new issue, and only doing so if you didn't find what you were looking for.
+## 📖 Overview
 
-The FFE Wiki is regularly updated with new info, or improvements to the info already here (such as rewording, grammar fixes etc.)
+Welcome to the official Friend File Encryptor (FFE) Wiki — your go-to source for everything FFE!  
+Whether you're just getting started or you're diving deep into advanced usage, this Wiki has the answers. From encrypting your first file to understanding internal definitions, it’s all here.
 
-## Finding Something
+Before opening a new issue, we recommend checking the Wiki first — your question might already be answered!
 
-To Quickly find something here, we recommend using the provided search bar instead of scrolling through the list of pages,
-because that'll take a while.
+We regularly update the Wiki with new information, improvements, and clarifications, so it’s always getting better.
 
-You can also press "CTRL + F" in your browser to search for a page, but as said above, we recommend the search bar.
+## 🔍 Finding What You Need
 
-## Adding something to the Wiki
+Looking for something specific? Use the search bar at the top — it's the fastest way to find what you're looking for.
 
-You can contribute to the FFE Wiki by submitting something to be added as an Issue. 
-To anyone who did so: Thanks for helping FFE!
+You can also press `CTRL + F` in your browser to search through the page manually, but the search bar is usually faster and more accurate.
 
-## Planned & Upcoming Pages
+## ✍️ Contributing to the Wiki
 
-Below is a list of pages that are already planned to be added to the Wiki:
+Got something to add? We’d love your help!  
+You can suggest new pages or edits by submitting an Issue. Every contribution helps make FFE better — and we truly appreciate your support.
 
-N/A
+## 📅 Planned & Upcoming Pages
 
-**Thanks for visiting the FFE Wiki!**
+Here’s a sneak peek at what’s planned for the Wiki:
+
+> _No pages listed yet — stay tuned!_
+
+---
+
+**Thanks for stopping by the FFE Wiki — your support keeps this project alive. ❤️**
