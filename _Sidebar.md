@@ -1,4 +1,4 @@
-# Wiki Navigation
+# FFE Wiki
 
 - [Home](Home)
 - [Encrypting Files](Encrypting-Files)
